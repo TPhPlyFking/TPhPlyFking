@@ -133,12 +133,12 @@
 <!--REPOS:START-->
 | 🪐 Repository | 📝 Description | 💻 Language | ⭐ |
 |---|---|---|---|
+| [UI-AI](https://github.com/TPhPlyFking/UI-AI) | — | JavaScript | 0 |
 | [ilearning-school](https://github.com/TPhPlyFking/ilearning-school) | — | JavaScript | 0 |
 | [UI-UCS](https://github.com/TPhPlyFking/UI-UCS) | — | JavaScript | 0 |
 | [Training-React](https://github.com/TPhPlyFking/Training-React) | — | JavaScript | 0 |
 | [Apartments-Selling-Website](https://github.com/TPhPlyFking/Apartments-Selling-Website) | — | PLpgSQL | 0 |
 | [Realtime-Hand-Gesture](https://github.com/TPhPlyFking/Realtime-Hand-Gesture) | — | Python | 0 |
-| [Lab01-Cloud](https://github.com/TPhPlyFking/Lab01-Cloud) | — | CSS | 0 |
 <!--REPOS:END-->
 
 <details>
