@@ -133,12 +133,12 @@
 <!--REPOS:START-->
 | 🪐 Repository | 📝 Description | 💻 Language | ⭐ |
 |---|---|---|---|
+| [hospital-delivery-robot](https://github.com/TPhPlyFking/hospital-delivery-robot) | Mô phỏng robot vận chuyển thuốc và thiết bị y tế trong bệnh viện, đồ án môn Trí tuệ nhân tạo | — | 0 |
 | [Final-Project-Cloud-Computing](https://github.com/TPhPlyFking/Final-Project-Cloud-Computing) | — | TypeScript | 0 |
 | [UI-AI](https://github.com/TPhPlyFking/UI-AI) | — | Python | 0 |
 | [ilearning-school](https://github.com/TPhPlyFking/ilearning-school) | — | JavaScript | 0 |
 | [UI-UCS](https://github.com/TPhPlyFking/UI-UCS) | — | JavaScript | 0 |
 | [Training-React](https://github.com/TPhPlyFking/Training-React) | — | JavaScript | 0 |
-| [Apartments-Selling-Website](https://github.com/TPhPlyFking/Apartments-Selling-Website) | — | PLpgSQL | 0 |
 <!--REPOS:END-->
 
 <details>
